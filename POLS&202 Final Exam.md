@@ -1,3 +1,5 @@
+credit goes to chatgpt for this one...
+
 # POLS 202 — Final Exam Study Guide
 
 > 30-minute oral examination | December 3–11, 2026
