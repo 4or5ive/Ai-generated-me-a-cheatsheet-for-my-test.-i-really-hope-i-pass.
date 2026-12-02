@@ -1,594 +1,1075 @@
-Credit to chatgpt
+# POLS 202 Final Exam --- Coursework-First Study Guide
 
-# POLS 202 Final Exam Study Guide
+**Purpose:** This guide teaches the coursework in plain language, then
+connects it to the teacher's exam questions and key terms. It is not a
+guide to personal assignments.
 
-**Coursework-first notes | Oral final | December 2026**
+**Labels** - **\[COURSEWORK TEXT PROVIDED\]**: based on the uploaded
+reading or transcript. - **\[RECONSTRUCTED\]**: the original text was
+unavailable; this section uses public descriptions, publisher materials,
+and the assigned chapter topics. It is not a substitute for details that
+only appear in the full reading.
 
-This guide uses the coursework text and the teacher's study sheet you uploaded. It is organized around the assigned materials first, then a smaller set of vocabulary worth memorizing. It is not meant to be a dictionary of every term on the study sheet.
+------------------------------------------------------------------------
 
-## How to use this guide
+# Part I --- Each reading and what it teaches
 
-Your teacher's instructions are very specific: for a term, be ready to **define it, give a concrete example, explain why it matters in real life, and connect it to an assigned reading or video**. The final is a 30-minute oral exam, and you cannot use notes during it.
+## 1. PBS documentary: *A Citizen's Guide to Preserving Democracy*
 
-Use this simple answer structure:
-
-1. **Definition:** What does the concept mean?
-2. **Course example:** Which reading, video, person, court case, or historical event shows it?
-3. **Importance:** What does it change for citizens or government?
-4. **Connection or trade-off:** What other course idea does it connect to? Is there a downside or competing democratic value?
-
-Try to answer naturally in about a minute, then let the professor's follow-up questions guide the detail. Do not memorize long paragraphs word-for-word.
-
-### Labels used below
-
-- **Provided coursework:** the actual transcript or reading excerpt was in your uploaded coursework file.
-- **Online reconstruction:** the original assigned material was marked `!!{}` in your file, so these notes use public descriptions, contents pages, teacher discussion materials, and other online sources. They are useful preparation, but they are not a substitute for having read the full assignment.
-- **Study-sheet connection:** the vocabulary appears on the teacher's list, but the uploaded reading does not explain it in detail.
-
----
-
-# Part I — The coursework
-
-## 1. PBS: *A Citizen's Guide to Preserving Democracy*
-
-**Status: Provided coursework — substantial transcript included.**
+**\[COURSEWORK TEXT PROVIDED --- substantial transcript\]**
 
 ### Main argument
 
-Democracy does not run automatically. It depends on citizens who understand how government works, stay informed, respect democratic rules, participate in public life, and work with people who disagree with them. Elections and the Constitution matter, but everyday civic habits matter too.
+Democracy does not preserve itself automatically. Elections and the
+Constitution matter, but democracy also depends on citizens' everyday
+behavior: staying informed, talking across political differences,
+respecting democratic rules, serving their communities, and putting the
+common good ahead of party loyalty. The documentary draws on Richard
+Haass's *The Bill of Obligations: The Ten Habits of Good Citizens*. Its
+central idea is that citizenship includes responsibilities as well as
+rights.
 
-### Main points to remember
+### A. Civility: disagreement is not war
 
-**A. Being a citizen means doing more than voting.**
+The documentary follows the Great Lakes Civility Project, where people
+with different political views meet and talk. The goal is not to make
+everyone agree; it is to show that disagreement can happen without
+treating opponents as enemies. The project contrasts productive
+conversation with hostile public meetings where the goal is to defeat or
+humiliate the other side.
 
-The documentary repeatedly argues that democracy needs active participation. It gives examples of volunteering, learning about public issues, voting, supporting public service, and helping communities solve problems. One message is that people should not treat democracy like a show they watch from the sidelines.
+**Why it matters:** Democracy requires disagreement because people have
+different interests and values. If disagreement becomes hostility or
+intimidation, people become less willing to participate and compromise
+becomes harder.
 
-**B. Civility makes disagreement productive.**
+### B. Being informed: facts do not arrive pre-labelled
 
-The Great Lakes Civility Project brings together people with different political views. Its example is Stephen Henderson, a progressive, and Nolan Finley, a conservative, who learned to maintain a friendship while disagreeing about politics. Their point is not that people must abandon their beliefs. It is that a conversation should not become a competition to humiliate the other person. Understanding how someone formed an opinion can make disagreement more useful.
+The documentary follows the Teen Fact-Checking Network and gives three
+questions for evaluating online claims: 1. **Who is behind the
+information?** Identify the person or organization and consider
+expertise and possible motives. 2. **What is the evidence?** Look for
+links, studies, documents, data, or other support. 3. **What do other
+sources say?** Check independent sources rather than trusting the
+original post.
 
-**C. Citizens need media and information literacy.**
+It also teaches **lateral reading**: leave the page or post and
+investigate what reliable independent sources say about the claim and
+its publisher.
 
-The transcript explains that information online is not automatically trustworthy and that people need to distinguish facts from opinions, recognize missing context, and check claims. The Teen Fact-Checking Network uses three central questions:
+**Why it matters:** Voters make decisions based on information. If false
+claims shape what citizens believe, elections and public debate become
+less informed. Media literacy is a civic skill.
 
-- Who is behind the information?
-- What evidence supports the claim?
-- What do other sources say?
+### C. Democratic norms: some should be protected; others challenged
 
-It also teaches **lateral reading**: leave the original website or post and check what independent sources say about the claim and its source. The goal is not to believe everything or distrust everything. It is to check before accepting or sharing information.
+A **norm** is an unwritten expectation about behavior. The documentary
+discusses the peaceful transfer of power and George Washington's
+decision to leave office after two terms. Washington's example created a
+tradition that later became the Twenty-second Amendment's formal
+two-term limit after Franklin D. Roosevelt was elected four times.
 
-**D. Democratic norms matter, but not every old norm deserves protection.**
+But not every old norm deserves protection. Norms excluding women and
+people of color from voting were challenged, and challenging them made
+the country more democratic. The documentary says the refusal to accept
+the 2020 election result and the January 6, 2021 attack on the Capitol
+violated the norm of peaceful transfer of power.
 
-The documentary distinguishes informal political norms from formal laws. George Washington established the two-term presidential tradition even though the original Constitution did not impose that limit. Franklin D. Roosevelt later served more than two terms; the country then adopted the Twenty-second Amendment, making the limit law.
+**Why it matters:** Democracy depends on both formal laws and informal
+expectations. The key question is whether a norm supports democratic
+values or undermines them.
 
-The documentary also discusses the peaceful transfer of power and the events of January 6, 2021. It argues that democratic leaders should accept legitimate election results and respect peaceful transfers. At the same time, it notes that some historical norms were unjust and had to be challenged, including norms that excluded women and people of color from voting. The important question is whether a norm protects democracy or blocks equal participation.
+### D. Participatory budgeting
 
-**E. Local participation can make government feel real.**
+**Participatory budgeting** lets residents vote on how part of a public
+budget should be spent. The documentary's Evanston, Illinois example
+shows that citizens can participate directly in local decisions, not
+just choose national politicians.
 
-The Evanston, Illinois, participatory-budgeting example lets residents help decide how to spend part of a public budget. The city collected more than 1,300 ideas, developed 20 proposals, and let residents vote on how to allocate $3 million. The transcript says roughly half of the participants had not previously attended a city meeting or spoken with a public official. This is a concrete example of people exercising political influence between major elections.
+### E. Civics education
 
-**F. The common good depends on people taking responsibility.**
+The documentary argues that schools should teach both citizens' rights
+and obligations. People need to understand how government works, what
+elected officials do, and how laws affect their lives. Elections are
+described as a fundamental check on government.
 
-The documentary uses Mothers Against Drunk Driving (MADD), public libraries, food pantries, parks, and public transportation to illustrate the common good. It also shows young people using DoSomething to move from caring about an issue to taking practical community action. The point is that community problems affect more people than the individual who first notices them.
+### F. Citizen action and the common good
 
-**G. Compromise can produce progress.**
+Examples include: - **DoSomething:** helps young people move from caring
+about an issue to taking practical action in their communities. -
+**MADD:** Candy Lightner founded Mothers Against Drunk Driving after her
+daughter was killed by a drunk driver. The grassroots organization
+helped change drunk-driving laws. - **Libraries, food pantries, parks,
+and mass transit:** examples of services and institutions that benefit a
+community broadly. - **Public service:** government, AmeriCorps, Peace
+Corps, and local service programs can improve communities.
 
-The documentary gives examples including the Great Compromise of 1787, the Civil Rights Act of 1964, the 1983 Social Security agreement, and bipartisan gun-safety legislation in 2022. The argument is that compromise can mean giving up part of what you want to achieve something useful. It is not automatically good: leaders should explain why a compromise is worth accepting and what it does or does not accomplish.
+The **common good** means conditions, services, and institutions that
+benefit the community broadly, not only one individual.
 
-### Important terms from this material
+### G. Nonviolence and informed patriotism
 
-- **Civic obligation:** A responsibility citizens have to help maintain a functioning democracy, not just enjoy its rights.
-- **Civility:** Treating political opponents respectfully enough to have a real discussion, even when disagreement remains.
-- **Democratic norm:** An unwritten expectation that helps democratic institutions function, such as accepting legitimate election results.
-- **Media literacy:** The ability to evaluate who produced information, what evidence supports it, and whether other sources confirm it.
-- **Lateral reading:** Checking a claim by leaving the original source and consulting independent sources.
-- **Participatory budgeting:** A process in which residents help decide how part of a public budget is spent.
-- **Common good:** Conditions or resources that benefit the wider community, such as libraries, parks, public safety, and accessible services.
+The documentary warns that political violence creates cycles of
+retaliation. It points to Gandhi and Martin Luther King Jr. as examples
+of nonviolent resistance. It distinguishes **blind patriotism** from
+**informed patriotism**: loving one's country does not mean approving of
+everything done in its name. Informed patriotism means understanding the
+country's principles and pursuing political goals through lawful,
+democratic means.
 
-### Why it matters for POLS 202
+### H. Compromise and putting country before party
 
-This reading connects citizenship to action. It shows that a democracy can have elections and constitutional rules but still weaken when citizens stop participating, accept misinformation, or treat political opponents as enemies. It also gives specific examples of how ordinary people can influence local decisions and preserve democratic norms.
+Compromise is often necessary for democracy to function. Refusing every
+compromise can prevent any policy from being adopted. The documentary's
+example of Utah Governor Spencer Cox and Democratic opponent Chris
+Peterson shows candidates emphasizing shared values despite competing
+for office.
 
-**Best exam connections:** Questions **1, 2, 3, 8, 9, and 10**. It is especially useful for questions about good citizenship, media, civic participation, democratic health, and how change happens.
+### Key terms from this documentary
 
----
+-   **Civic obligations:** responsibilities citizens have to help
+    democracy function.
+-   **Civility:** respectful conduct during disagreement; it does not
+    require agreement.
+-   **Democratic norms:** unwritten expectations that support democracy,
+    such as accepting election outcomes.
+-   **Media literacy:** ability to assess the source, evidence, and
+    reliability of information.
+-   **Lateral reading:** checking independent sources outside the
+    original page.
+-   **Participatory budgeting:** residents help decide how part of a
+    public budget is spent.
+-   **Common good:** conditions and services that benefit the community
+    broadly.
+-   **Informed patriotism:** commitment to the country combined with
+    knowledge of its principles and lawful action.
 
-## 2. Lawrence Lessig: “Lesterland” / the money election
+### Exam connections
 
-**Status: Provided coursework — talk transcript included.**
+-   **Q1 citizenship:** strongest direct source; citizenship is more
+    than voting.
+-   **Q3 democracy's health:** polarization, misinformation, weak civic
+    education, and threats to peaceful transfers of power.
+-   **Q8 social change:** DoSomething, MADD, participatory budgeting,
+    public service, and nonviolence.
+-   **Q9 media:** the three fact-checking questions and lateral reading.
+-   **Q10 connections:** pair civic obligations with McRaney's
+    explanations of inaction.
+
+------------------------------------------------------------------------
+
+## 2. Lawrence Lessig: "Lesterland" / "We the People and the Republic We Must Reclaim"
+
+**\[COURSEWORK TEXT PROVIDED --- substantial talk transcript\]**
 
 ### Main argument
 
-Lawrence Lessig argues that American politics has two important elections. The public election is when citizens vote, but before that there is a “money election”: candidates must often raise enough money from a small group of wealthy donors to become competitive. This gives major funders influence before most voters get to choose.
+Lessig argues that American politics effectively has two elections: 1.
+The **general election**, where voters choose candidates. 2. The **money
+election**, where a small group of wealthy donors helps determine which
+candidates can raise enough money to become viable.
 
-### Main points to remember
+He explains this with fictional **Lesterland**. Almost everyone is an
+ordinary citizen, but a tiny group called the Lesters gets a special
+election that determines which candidates can compete in the public
+election. The metaphor illustrates how fundraising can give a small
+donor group disproportionate influence before voters cast their ballots.
 
-**A. What is Lesterland?**
+### Main points
 
-Lessig invents a fictional country where a tiny group of people named Lester has special influence over which candidates can compete in the general election. He compares the Lesters to major political funders in the United States. The metaphor makes it easier to see how a system can hold public elections while still giving a small group disproportionate influence over who gets to run successfully.
+**Donor dependence:** Candidates often need to do well in fundraising to
+run competitive campaigns. Lessig gives historical figures to show how
+small the group of significant donors was in the election cycle he
+discusses.
 
-**B. Fundraising changes politicians' incentives.**
+**Fundraising shapes priorities:** Lessig says members of Congress may
+spend a large share of their time raising money. They can become
+constantly aware of how decisions might affect future donations.
 
-The talk gives figures from the 2010 election cycle, including the claim that a very small share of Americans supplied a large share of campaign and Super PAC money. Lessig also says members of Congress can spend a large portion of their time fundraising. These are figures from the period of the talk, not current campaign-finance statistics.
+**Structural corruption:** Lessig is not necessarily accusing
+politicians of illegal bribes. His argument is that the system can
+distort representation even when everyone follows the law.
+Representatives should depend on the public, but the system can make
+them depend on major funders.
 
-His central point is about incentives: a representative who constantly needs donations may become more attentive to the interests and concerns of funders. Even without an explicit deal, the need to raise money can influence what politicians prioritize and how they behave.
+**Lobbying and the revolving door:** Lobbyists seek to influence
+government for clients or organizations. The **revolving door** is
+movement between government jobs and private lobbying work. Lessig
+argues that career incentives can reinforce relationships between
+government and powerful interests.
 
-**C. Lessig calls this structural or legal corruption.**
+**Bipartisan effects:** Lessig says donor dependence can block reforms
+from either political side and protect the status quo.
 
-He is not mainly talking about a criminal bribe or a secret cash payment. He is talking about a political system whose normal rules make elected officials dependent on a narrow group of donors instead of the public as a whole. The system can be legal and still conflict with the idea of representative democracy.
+**Proposed solution:** Lessig supports small-dollar-funded elections and
+citizen-funded campaigns. Public matching systems or democracy vouchers
+could spread political influence across more ordinary citizens rather
+than concentrating it among a narrow donor class.
 
-**D. Lobbying and the revolving door reinforce the problem.**
+### Why it matters
 
-Lessig describes an influence economy involving lobbyists and the movement of people between government jobs and lobbying careers. He argues that this can make public officials think about future employment and access as well as their current responsibilities. He also argues that political dysfunction can benefit the fundraising and lobbying system.
+Equal voting rights do not necessarily mean equal political influence.
+People may each have one vote but unequal access to candidates and
+policymakers. Lessig links economic inequality to political inequality.
 
-**E. His proposed solution is to widen the funding base.**
+### Key terms
 
-Lessig supports small-donor and citizen-funded election systems. He discusses proposals such as public campaign funding and vouchers that let ordinary people direct public funds to candidates. His goal is to make candidates less dependent on a tiny donor class and more dependent on a broader share of the public.
+-   **Money election:** fundraising contest candidates often need to
+    succeed in before the public election.
+-   **Structural corruption:** system-level distortion of public
+    decision-making, even without illegal conduct.
+-   **Lobbyist:** person who tries to influence government for a client
+    or organization.
+-   **Revolving door:** movement between government positions and
+    private-sector lobbying jobs.
+-   **Small-dollar funding:** campaign funding from many ordinary people
+    giving relatively small amounts.
+-   **Democracy vouchers:** public vouchers residents can direct to
+    qualifying candidates.
+-   **Plutocracy:** a system where wealthy people have disproportionate
+    political power.
 
-### Important terms from this material
+### Exam connections
 
-- **Money election:** The fundraising stage that determines which candidates can realistically compete before the public election.
-- **Structural/legal corruption:** A system that creates distorted incentives or unequal political influence even when no criminal bribe has occurred.
-- **Lobbyist:** Someone paid to influence government decisions on behalf of a person or organization.
-- **Revolving door:** Movement between government jobs and private-sector jobs that involve influencing government.
-- **Democracy vouchers / citizen-funded elections:** Public-financing ideas intended to give ordinary residents a stronger role in funding campaigns.
+-   **Q3:** donor dependence can weaken democracy.
+-   **Q4:** strongest source for explaining who has political power and
+    why.
+-   **Q10:** pair Lessig with *Tyranny of the Minority*: money shapes
+    who gets access before voting; institutions shape how votes
+    translate into power.
 
-### Why it matters for POLS 202
+------------------------------------------------------------------------
 
-Lessig is asking whether political equality is real when everyone technically has one vote, but a small group has much greater influence over candidate selection and policy access. This connects economic inequality to political inequality. It also gives you a specific argument about why campaign-finance reform might be needed before other policy reforms can succeed.
+## 3. Levitsky and Ziblatt, *Tyranny of the Minority*
 
-**Best exam connections:** Questions **2, 3, 4, 8, and 10**. It is most important for the question about who has power in American politics and whether wealth gives some people more influence than others.
-
----
-
-## 3. Levitsky and Ziblatt: *Tyranny of the Minority*
-
-**Status: Provided coursework — selected excerpts included.**
-
-Your upload includes excerpts from **Chapter 5, “Fettered Majorities,” Chapter 6, “Minority Rule,”** and a later section titled **“Democratizing Our Democracy.”** These are substantial excerpts, not the entire book.
-
-### Main argument
-
-The authors argue that American democracy has two necessary parts: **majority rule** and **minority rights**. A majority should be able to choose leaders and make ordinary policy, but it should not be able to take away basic rights from individuals or groups. The danger they focus on is when political institutions go beyond protecting minority rights and allow a partisan minority to exercise power over the majority.
-
-### Main points to remember
-
-**A. Minority rights and minority rule are not the same thing.**
-
-Minority rights protect civil liberties and fair political competition from an abusive majority. Minority rule occurs when a political minority can repeatedly govern or block the majority's preferences because the rules give it disproportionate power. The authors support protecting rights, but argue that the American system has accumulated too many barriers to majority rule.
-
-**B. The Voting Rights Act shows why voting protections matter.**
-
-The excerpt discusses John Lewis, Bloody Sunday in Selma in 1965, and the Voting Rights Act of 1965. The law allowed federal review of changes to voting procedures in jurisdictions with histories of racial discrimination. This advance-review process was known as **preclearance**.
-
-In *Shelby County v. Holder* (2013), the Supreme Court invalidated the coverage formula used to determine which jurisdictions were subject to preclearance. The excerpt explains that, after the decision, a number of states introduced restrictive voting laws and closed or changed polling places. The authors use this history to show that voting rights protections can be weakened even after they have broad public and bipartisan support.
-
-**C. The Constitution contains counter-majoritarian features.**
-
-A counter-majoritarian institution or rule makes it harder for a current majority to exercise power. Some are important protections, such as the Bill of Rights. The authors also identify features that can give small or politically organized minorities extra influence:
-
-- Federalism, which divides power between the national government and state governments.
-- Bicameral Congress, where legislation must pass both the House and Senate.
-- The Senate, where every state receives two senators regardless of population.
-- The Electoral College, which can elect a president who did not win the national popular vote.
-- Difficult constitutional-amendment rules requiring supermajorities.
-- The filibuster, which can allow a Senate minority to block legislation.
-
-The important distinction is that these mechanisms are not all equally harmful. The Bill of Rights protects individual liberty. The authors argue that other rules can create excessive minority veto power.
-
-**D. The three-fifths clause and the Senate show how founding compromises shaped representation.**
-
-The Constitution's three-fifths clause counted enslaved people as three-fifths of a person for purposes of representation and taxation, even though enslaved people were denied political rights. The arrangement increased the political representation of slaveholding states. After the Civil War, the clause became obsolete, but equal state representation in the Senate remained. That Senate arrangement gives residents of less-populated states more influence per person than residents of populous states.
-
-**E. Electoral rules can distort the relationship between votes and seats.**
-
-The authors discuss the Electoral College, winner-take-all allocation of electoral votes, and first-past-the-post elections in single-member districts. They also discuss gerrymandering, in which district boundaries are drawn to advantage a party or group. These rules can help a party win power without winning the largest share of votes nationally or across a state.
-
-**F. The filibuster creates another barrier to majority rule.**
-
-The excerpt describes the filibuster as a Senate rule, not a requirement written into the Constitution. Under the modern procedure for most legislation, ending debate generally requires 60 votes. The authors argue that this gives a minority of senators the ability to block bills supported by a majority. The related term **cloture** means the procedure for ending debate.
-
-**G. Institutions can shield parties from electoral consequences.**
-
-The authors argue that parties normally have an incentive to broaden their appeal after losing elections. But if a party can keep winning control through institutions that overrepresent certain areas or groups, it may not feel the same pressure to change. The excerpt discusses the Republican Party's response to the 2020 election defeat and January 6, 2021, as an example in the authors' argument about democratic backsliding and weakened electoral accountability.
-
-This is the authors' political-science argument. In an exam answer, explain their reasoning and evidence rather than presenting every interpretation as an uncontested fact.
-
-**H. Democratic reform requires sustained public pressure.**
-
-The later section argues that major democratic reforms came from long social movements, not from one heroic individual acting alone. The authors discuss the women's suffrage movement, civil rights organizing, and the Seventeenth Amendment's campaign for direct election of senators. These movements took years, involved coalitions, and used organizing, petitions, referenda, marches, strikes, and other forms of public pressure.
-
-**I. The authors propose making the system more democratic.**
-
-The excerpts discuss ideas such as strengthening voting rights, making voting easier, restoring protections against discriminatory election rules, using independent redistricting commissions, and reducing institutions that allow partisan minorities to block governing majorities. Their broader point is that democracy can be repaired through more meaningful democratic participation and competition.
-
-### Important terms from this material
-
-- **Majority rule:** The principle that the side with majority support should generally be able to make collective decisions.
-- **Minority rights:** Basic liberties and political protections that should not depend on winning an election.
-- **Counter-majoritarian institution:** A structure or rule that limits the power of an electoral majority.
-- **Minority rule:** A situation in which a political minority exercises governing power over the majority.
-- **Preclearance:** A requirement that certain jurisdictions receive federal approval before changing voting rules.
-- **Malapportionment:** Unequal representation relative to population, such as the Senate giving every state two senators.
-- **Gerrymandering:** Drawing electoral district boundaries to advantage a political party or group.
-- **Filibuster / cloture:** The filibuster delays or blocks Senate action; cloture is the procedure used to end debate.
-- **Democratic backsliding:** The gradual weakening of democratic rules, rights, norms, or accountability.
-
-### Why it matters for POLS 202
-
-This reading ties American constitutional design to real political power. It asks whether institutions created to protect liberty and prevent concentrated power can also make government less responsive to voters. It is especially useful for explaining the tension between majority rule, minority rights, representation, voting access, and constitutional reform.
-
-**Best exam connections:** Questions **3, 4, 5, 6, 8, 10, and 11**. This is the most directly relevant reading for question 11 about minority rule.
-
----
-
-## 4. David McRaney: *You Are Not So Smart* — Chapter 10, “The Bystander Effect”
-
-**Status: Provided coursework — chapter text included.**
+**\[COURSEWORK TEXT PROVIDED --- selected excerpts, not necessarily the
+whole book\]**
 
 ### Main argument
 
-The misconception is that people automatically rush to help when someone needs assistance. McRaney explains that, in some situations, the more people who witness a problem, the less likely any one person is to act.
+The excerpts argue that American institutions can allow a political
+minority to exercise power over a national majority. Some institutions
+were designed to slow majority rule and protect minority rights. But
+when counter-majoritarian features become too strong, they can produce
+**minority rule**.
 
-### Main points to remember
+Protecting minority rights and allowing a political minority to dominate
+are not the same thing.
 
-- **Diffusion of responsibility:** Each person assumes someone else will take responsibility, so nobody acts.
-- **Pluralistic ignorance:** People look at others to decide whether a situation is serious. If everyone appears calm, each person may think they are the only one who is worried.
-- **Fear of embarrassment:** Someone may hesitate because they do not want to overreact or look foolish.
-- **Illusion of transparency:** People assume others can see what they are thinking or feeling, even when those feelings are not obvious.
-- **Time pressure:** McRaney describes the Good Samaritan experiment, in which students who thought they had plenty of time were much more likely to stop and help than students who thought they were late.
+### A. Voting Rights Act and preclearance
 
-### Examples from the chapter
+The excerpt begins with John Lewis and the 1965 Voting Rights Act (VRA).
+Lewis helped lead the peaceful march across the Edmund Pettus Bridge in
+Selma, Alabama, on March 7, 1965. State troopers attacked the marchers;
+televised violence helped build public pressure for federal action.
 
-McRaney describes experiments by Bibb Latané and John Darley. In one, people were slower to respond to smoke in a room when other participants were present. In another, more people checked on an apparently injured person when they were alone than when they were in a group. The chapter also describes the Good Samaritan experiment: about 60 percent of students who had plenty of time stopped to help, compared with about 10 percent of those who believed they were late.
+The VRA authorized federal oversight in jurisdictions with histories of
+racial discrimination in voting. **Preclearance** required certain
+jurisdictions to obtain federal approval before changing voting rules.
 
-**Accuracy note:** McRaney says the popular account of the Kitty Genovese case involving 38 witnesses was sensationalized and later debunked. The broader bystander-effect research does not depend on that simplified story being true.
+In *Shelby County v. Holder* (2013), the Supreme Court invalidated the
+formula determining which jurisdictions were covered by preclearance.
+Justice Ruth Bader Ginsburg argued that removing preclearance was like
+throwing away an umbrella during a rainstorm because it had kept people
+dry. The excerpt says that after the decision, some jurisdictions
+adopted voter-roll purges, polling-place closures, and restrictive
+voting laws.
 
-### Why it matters for POLS 202
+**Lesson:** formal voting rights require practical protections; they can
+be weakened even after major legal progress.
 
-A community can have many people who care about a problem but still fail to respond because everyone assumes someone else will handle it. The same pattern can affect civic life: people may wait for someone else to organize, volunteer, contact officials, or defend democratic norms. The chapter's practical lesson is that one person taking a constructive first step can prompt others to join.
+### B. Three-fifths clause
 
-**Best exam connections:** Questions **1, 8, and 10**. It connects most directly to civic responsibility, collective action, and the free-rider problem.
+The excerpts discuss the **three-fifths clause**, which counted enslaved
+people as three-fifths of a person for representation and taxation.
+Enslaved people did not receive political rights from this arrangement;
+slaveholding states gained additional representation based on people
+they enslaved. It illustrates how constitutional compromises distributed
+power unjustly.
 
----
+### C. Counter-majoritarian institutions
 
-## 5. David McRaney: *You Are Not So Smart* — Chapter 37, “Learned Helplessness”
+A **counter-majoritarian** institution or rule makes it harder for a
+simple majority to exercise power. Examples include: - The Senate, where
+every state gets two senators regardless of population. - The Electoral
+College, which can elect a president who did not win the national
+popular vote. - The Supreme Court, whose justices are unelected and
+serve long terms. - The filibuster and other supermajority
+requirements. - Electoral arrangements and district maps that distort
+the relationship between votes and seats.
 
-**Status: Provided coursework — chapter text included.**
+These features can slow government and protect rights. The authors'
+concern is that excessive counter-majoritarianism can let a political
+minority block or control government.
+
+### D. Electoral competition and party incentives
+
+Parties normally have an incentive to change after losing elections:
+they broaden their appeal to win next time. But if institutions let a
+party win power without winning the national popular vote, the incentive
+to appeal to a broader public weakens.
+
+The excerpt uses the Republican Party after the 2020 election as an
+example of doubling down on Trumpism rather than moderating after
+electoral losses. The wider point is about incentives created by
+institutions.
+
+### E. Gerrymandering
+
+**Gerrymandering** means drawing electoral district boundaries to
+advantage a party or group. It can let a party win more seats than its
+share of the vote would normally suggest. The excerpts discuss court
+decisions limiting federal courts' role in reviewing partisan
+gerrymandering.
+
+### F. Constitutional change and reform
+
+The excerpts argue that constitutions are human creations, not perfect
+or sacred documents. Institutions can become dysfunctional as society
+changes.
+
+They discuss major periods of democratic reform: - **Reconstruction:**
+the Thirteenth, Fourteenth, and Fifteenth Amendments and laws that
+expanded freedom and political rights for formerly enslaved people,
+although many gains were later undermined. - **1910s--1920:** the
+Sixteenth Amendment (income tax), Seventeenth Amendment (direct election
+of senators), and Nineteenth Amendment (women's suffrage). - **1960s:**
+court decisions against malapportionment, the Civil Rights Act of 1964,
+and the Voting Rights Act of 1965.
+
+These reforms followed years of organizing, public education, legal
+advocacy, protest, coalition-building, and political pressure. The
+women's suffrage movement shows how reform can take decades. The
+Seventeenth Amendment also followed years of organizing and state-level
+workarounds.
+
+### What to remember
+
+The lesson is not "majority rule is always good." A majority must not be
+allowed to strip minorities of basic rights. The challenge is to protect
+individual and minority rights while preventing political institutions
+from allowing a durable minority to govern over everyone else.
+
+### Key terms
+
+-   **Minority rule:** a political minority exercises governing power
+    over a majority.
+-   **Counter-majoritarian institutions:** rules or institutions that
+    limit majority power.
+-   **Malapportionment:** unequal representation because districts or
+    states of different populations receive unequal political weight.
+-   **Preclearance:** former VRA requirement that certain jurisdictions
+    get federal approval before changing voting rules.
+-   **Voting Rights Act:** 1965 federal law aimed at preventing racial
+    discrimination in voting.
+-   **Gerrymandering:** drawing electoral districts to advantage a party
+    or group.
+-   **Democratic backsliding:** gradual weakening of democratic rules,
+    rights, or institutions.
+-   **First-past-the-post:** candidate with the most votes wins, even
+    without a majority.
+-   **Electoral College:** indirect system used to elect the U.S.
+    president.
+-   **Social movement:** organized collective action seeking political
+    or social change.
+
+### Exam connections
+
+-   **Q3:** minority rule, backsliding, gerrymandering, and
+    voting-rights setbacks.
+-   **Q5:** Senate, Electoral College, Supreme Court, and amendment
+    process.
+-   **Q6:** Reconstruction, women's suffrage, Seventeenth Amendment,
+    civil rights, John Lewis, and the VRA.
+-   **Q8:** long campaigns for suffrage, direct election of senators,
+    and civil rights.
+-   **Q11:** main source for minority rule and counter-majoritarian
+    institutions.
+
+------------------------------------------------------------------------
+
+## 4. David McRaney, *You Are Not So Smart*, Chapter 10: "The Bystander Effect"
+
+**\[COURSEWORK TEXT PROVIDED\]**
 
 ### Main argument
 
-The misconception is that people always try to escape a bad situation. McRaney explains that repeated experiences of having little control can teach people that trying is pointless. They may stop acting even when a way forward later becomes possible.
+The chapter challenges the belief that people automatically rush to help
+when someone is in trouble. When more people witness an emergency, each
+individual may be less likely to act because the crowd reduces each
+person's sense of responsibility.
 
-### Main points to remember
+### Mechanisms
 
-**A. The feeling of control affects whether people keep trying.**
+-   **Diffusion of responsibility:** each person assumes someone else
+    will help.
+-   **Pluralistic ignorance:** people look at others to decide whether a
+    situation is serious. If everyone appears calm, each person may
+    conclude no action is needed.
+-   **Fear of embarrassment:** people hesitate because they worry about
+    overreacting or looking foolish.
+-   **Time pressure:** people are less likely to help when they believe
+    they are late or rushed.
 
-The chapter describes Martin Seligman's early research on learned helplessness. Subjects that had previously experienced situations they could not control were less likely to try to escape when an opportunity later appeared. The broader idea is that people can learn expectations of powerlessness.
+The chapter describes classic studies by Bibb Latané and John Darley. In
+the smoke-filled-room experiment, people alone were more likely to
+report smoke quickly, while groups often watched one another and
+delayed. Other studies found that people were more likely to help when
+alone than when surrounded by witnesses.
+
+The chapter also corrects the popular story that 38 witnesses watched
+Kitty Genovese being attacked and did nothing; that version was
+sensationalized and is not an accurate account.
+
+### Course connection
+
+People may care about public problems but wait for someone else to act.
+This helps explain passivity in communities and civic life. The useful
+lesson is to take responsibility rather than assume somebody else will
+do it.
+
+### Exam connections
+
+-   **Q1:** good citizenship means not assuming other people will do all
+    the work.
+-   **Q8:** change often begins when individuals take responsibility and
+    organize.
+-   **Q10:** pair with learned helplessness; the bystander effect is
+    "someone else will do it."
+
+------------------------------------------------------------------------
+
+## 5. David McRaney, *You Are Not So Smart*, Chapter 37: "Learned Helplessness"
+
+**\[COURSEWORK TEXT PROVIDED\]**
+
+### Main argument
+
+Repeated experiences of having no control can teach people that trying
+is pointless. Later, even when an opportunity to change the situation
+appears, they may not try because they expect failure.
+
+### Explanatory style
+
+The chapter describes how people explain setbacks: - **Personal:** Is
+the problem my fault, or are outside circumstances involved? -
+**Permanent:** Will it last forever, or is it temporary? -
+**Pervasive:** Does it affect everything, or only one part of life?
+
+A pessimistic explanatory style treats setbacks as personal, permanent,
+and pervasive, which can make people more likely to give up.
+
+The chapter discusses Martin Seligman's research, the Langer and Rodin
+nursing-home study about meaningful choices, and a classroom
+demonstration where repeated failure made students less likely to keep
+trying.
+
+### Course connection
+
+If people believe government never listens or nothing can change, they
+may stop voting, organizing, or participating. The course's larger
+question is how citizens can maintain a sense of agency and take
+achievable steps toward change.
+
+### Exam connections
+
+-   **Q1:** citizenship includes acting as though participation can
+    matter.
+-   **Q8:** social change requires persistence; setbacks do not prove
+    reform is impossible.
+-   **Q10:** pair with the bystander effect; learned helplessness is
+    "nothing I do will matter."
+
+------------------------------------------------------------------------
+
+## 6. Michael Moore, *Where to Invade Next* (2015)
+
+**\[RECONSTRUCTED --- no transcript was supplied\]**
+
+### Main argument
+
+Moore visits other countries to examine policies and social practices he
+believes the United States could learn from. The "invasion" is a joke:
+instead of taking territory or resources, he wants to bring home useful
+ideas.
+
+The broader argument is that policies Americans may assume are
+impossible already exist elsewhere. Comparing countries challenges
+assumptions about what government can do and what society should
+prioritize.
+
+### Country examples
+
+-   **Italy:** paid vacation, parental leave, and worker benefits.
+-   **France:** school meals and sex education; school food is treated
+    as part of education and public health.
+-   **Finland:** education with less emphasis on homework and
+    standardized testing and more emphasis on student well-being.
+-   **Slovenia:** access to higher education without the level of
+    student debt common in the United States.
+-   **Germany:** worker protections and direct teaching about the
+    Holocaust and national wrongdoing.
+-   **Portugal:** drug decriminalization and public-health approaches.
+-   **Norway:** prisons emphasizing rehabilitation and return to
+    society.
+-   **Tunisia:** women's rights and legal equality.
+-   **Iceland:** women's leadership and accountability after the
+    financial crisis.
+
+### Critical perspective
+
+The film is persuasive documentary, not a neutral exhaustive comparison.
+Moore selects examples that support his message. A strong response can
+explain his argument while recognizing that a policy cannot
+automatically be copied without considering cost, history, institutions,
+and local conditions.
+
+### Course connection
+
+The film connects government choices to daily life: work, education,
+health, equality, criminal justice, and economic security. It encourages
+comparative thinking rather than assuming the U.S. system is the only
+possible model.
 
-**B. Explanatory style shapes how people interpret setbacks.**
+### Exam connections
+
+-   **Q2:** a video that challenges assumptions about American
+    government.
+-   **Q3:** examples of policy choices that may improve social
+    well-being.
+-   **Q5:** raises questions about government's role and how
+    institutions shape policy.
+-   **Q10:** pair with *A Citizen's Guide*: public policy and civic
+    participation shape the common good.
+
+Public references: [BFI
+review](https://www.bfi.org.uk/sight-and-sound/reviews/where-invade-next-first-look),
+[RogerEbert.com
+review](https://www.rogerebert.com/reviews/where-to-invade-next-2015),
+[film synopsis](https://www.rottentomatoes.com/m/where_to_invade_next).
+
+------------------------------------------------------------------------
+
+## 7. Daniel G. Newman and George O'Connor, *Unrig: How to Fix Our Broken Democracy*
+
+**\[RECONSTRUCTED --- assigned chapter text was unavailable\]**
+
+The coursework list identifies sections on **Congress and Lobbying**,
+**Political Money**, **The Wealth Hoarders**, and **The Next Steps for
+You**. The book is a graphic nonfiction work about problems in American
+democracy and possible reforms.
+
+### A. Congress and Lobbying
+
+This section examines how organized interests try to influence
+lawmakers. Lobbyists may provide information and arguments, but
+organizations with money and access can have more opportunities to shape
+policy than ordinary constituents.
+
+A **constituent** is a person represented by an elected official. A
+**legislator** is an elected lawmaker. The democratic ideal is that
+legislators listen to constituents, but lobbying raises the question of
+whose voices are heard most often.
 
-McRaney describes three dimensions:
+### B. Political Money
+
+This section examines how money enters elections and how
+campaign-finance rules affect political competition. It connects to
+*Citizens United v. FEC* (2010), which held that government may not
+restrict independent political expenditures by corporations and unions
+on the basis of speaker identity.
 
-- **Personal:** Do I blame myself, or recognize outside causes?
-- **Permanent:** Do I think the problem will never change, or that it may be temporary?
-- **Pervasive:** Do I think the problem affects everything, or only one part of life?
+Distinguish: - **Campaign contributions:** money given to a candidate or
+campaign, subject to contribution rules. - **Independent expenditures:**
+spending to support or oppose candidates that is not coordinated with
+the candidate. - **Dark money:** political spending where the original
+source is difficult for the public to identify. - **Transparent money:**
+funding where donors and sources are disclosed.
 
-A pessimistic explanatory style tends to see setbacks as personal, permanent, and pervasive. That can make giving up more likely.
+The democratic concern is whether large or hidden sources of money give
+some interests greater access or influence.
 
-**C. Small choices can help restore a sense of agency.**
+### C. The Wealth Hoarders
 
-The chapter describes a nursing-home study by Ellen Langer and Judith Rodin in which residents who had more choices and responsibilities remained more active and healthy than residents whose lives were controlled for them. It also describes Charisse Nixon's classroom word-unscrambling demonstration, showing how repeated experiences of failure can make students stop trying.
+This section links concentrated wealth to concentrated political
+influence. Wealth can shape politics through donations, lobbying,
+access, and the ability to fund advocacy. This connects to
+**plutocracy**, where wealth translates into disproportionate political
+power.
 
-**D. The political connection is civic disengagement.**
+### D. The Next Steps for You
 
-McRaney directly connects learned helplessness to people who do not vote because they believe nothing ever changes or that one person's vote cannot matter. If people see government as completely beyond their influence, they may stop participating.
+The final section turns from diagnosis to participation. Its practical
+message is that citizens can learn the rules, join organizations,
+support reforms, and take civic action.
 
-### Why it matters for POLS 202
+### What to remember
 
-This chapter explains a psychological barrier to citizenship. The bystander effect is about responsibility being spread across a crowd; learned helplessness is about an individual believing their actions cannot change anything. Both can reduce participation, but they describe different reasons for inaction.
+*Unrig* links three stages of unequal influence: money can shape which
+candidates compete; lobbying can shape which interests lawmakers hear;
+and wealth concentration can reinforce both advantages.
 
-**Best exam connections:** Questions **1, 3, 8, and 10**. It is useful when explaining why citizens disengage and how participation can be rebuilt.
+### Exam connections
 
----
+-   **Q3:** structural problems and reform.
+-   **Q4:** wealth, political money, lobbying, and access.
+-   **Q8:** citizen participation and reform.
+-   **Q10:** pair with Lessig; democracy requires more than equal
+    ballots.
 
-## 6. Michael Moore: *Where to Invade Next*
+Public references: [official book overview and table of
+contents](https://www.unrigbook.com/about), [official sample chapter and
+contents](https://www.unrigbook.com/start-reading).
 
-**Status: Online reconstruction — your file says no transcript was available.**
+------------------------------------------------------------------------
 
-### Main idea
+## 8. Cynthia and Sanford Levinson, *Fault Lines in the Constitution*
 
-This 2015 documentary uses a satirical travel format: Michael Moore visits other countries and looks for policies or social practices that he thinks the United States could learn from. The film focuses on work, education, health and equality, criminal justice, and other public-policy choices.
+**\[RECONSTRUCTED --- publisher discussion guide available; full book
+text was not supplied\]**
 
-### Examples highlighted in public film descriptions and reviews
+### Main argument
 
-- **Italy:** Paid vacation, parental leave, and worker benefits.
-- **France:** School meals and sex education.
-- **Finland:** Education policy, including less emphasis on homework and standardized testing.
-- **Slovenia:** More accessible higher education.
-- **Germany:** Worker protections and teaching the history of the Holocaust.
-- **Portugal:** A different approach to drug policy and the death penalty.
-- **Norway:** A prison system that emphasizes rehabilitation.
-- **Tunisia:** Women's health and legal equality.
-- **Iceland:** Women's leadership and the response to a financial crisis.
+Many current political problems have roots in compromises made when the
+Constitution was written. The authors argue that the Constitution has
+strengths, but its structure can also cause gridlock, unequal
+representation, and problems responding to modern crises. The question
+is whether rules designed in 1787 still work well in a very different
+country.
 
-These are the film's featured examples, not proof that every part of each country's system is better than the United States. The film selects policies to make an argument.
+### A. Bicameralism and the Senate
 
-### Main point to take away
+**Bicameralism** means having two legislative chambers. Congress has the
+House and Senate. House representation is based on population; every
+state gets two senators regardless of population.
 
-The documentary encourages viewers to compare public policies instead of assuming the American system is the only possible model. It suggests that government choices can affect everyday life, including work-life balance, education, equality, and how society responds to crime.
+The Great Compromise helped secure agreement at the Constitutional
+Convention, but it created unequal representation in the Senate: a
+senator from a small state represents far fewer people than a senator
+from a large state. The two chambers can also block each other, creating
+gridlock.
 
-### A useful critical perspective
+### B. Presidential veto and supermajority rules
 
-Moore is making an argument, not producing a neutral, comprehensive comparison of every country. A strong exam answer can explain what the film wants viewers to notice and then acknowledge that selected success stories may leave out costs, trade-offs, or problems in the countries being featured. That is not dismissing the film; it is evaluating evidence instead of accepting a documentary's framing automatically.
+The president can veto legislation passed by Congress. Congress can
+override a veto with a two-thirds vote in each chamber. The discussion
+guide asks whether this gives the president too much power over
+legislation.
 
-### Why it matters for POLS 202
+The book also discusses the Senate filibuster and other
+**supermajority** rules. These can protect minority viewpoints, but they
+can also make it difficult for a majority to pass laws.
 
-It connects political institutions and policy decisions to quality of life. It can help answer questions about what government should do, how democratic societies make policy choices, and whether the United States should learn from other democracies.
+### C. Gerrymandering and representation
 
-**Best exam connections:** Questions **2, 3, 5, and 10**. Use one or two specific country examples rather than trying to memorize every stop in the film.
+Gerrymandering means drawing district boundaries to advantage a party or
+group. It can distort the relationship between votes and seats and make
+elections less competitive.
 
----
+### D. Taxation without representation
 
-## 7. Daniel G. Newman and George O'Connor: *Unrig: How to Fix Our Broken Democracy*
+Residents of Washington, D.C., and U.S. territories have limited
+representation in Congress compared with residents of states. This
+raises a democratic question: should people who are governed and taxed
+have full representation in the national legislature?
 
-**Status: Online reconstruction — your file marks this book as unavailable.**
+### E. Direct democracy
 
-### Main idea
+The federal Constitution creates a representative system, while many
+states allow initiatives and referenda. - **Initiative:** citizens
+propose a law or constitutional change for a public vote. -
+**Referendum:** voters decide on a law or policy question, often one
+already passed by a legislature.
+
+### F. Voting rights and eligibility for office
 
-*Unrig* is a nonfiction graphic novel about how political rules, campaign money, lobbying, voting access, and election systems can give wealthy or organized interests more influence than ordinary voters. Its official description says the book examines how the system can work for the wealthy and powerful and presents ways citizens can help return political power to the public.
+The book reviews how voting rules have changed, including residence,
+registration, identification, and polling procedures. Constitutional
+minimum ages are 25 for the House, 30 for the Senate, and 35 for the
+presidency. There are no constitutional maximum ages for these offices.
+
+### G. Presidential term limits and Electoral College
+
+The Twenty-second Amendment limits a president to two elected terms. The
+Electoral College indirectly chooses the president. The book discusses
+swing states, small states, popular-vote/electoral-vote splits, and
+alternatives such as eliminating winner-take-all rules or adopting the
+National Popular Vote plan.
+
+### H. Continuity, succession, and inauguration
 
-The official contents list chapters on **Congress and Lobbying, Political Money, The Wealth Hoarders, Who Votes, Drawing the Districts, Picking the Winners, Electing a President,** and **The Next Steps for You**.
+The book considers what happens if many members of Congress or
+government officials cannot serve, how presidential succession works,
+and whether inauguration timing creates problems. The broader issue is
+whether constitutional rules are clear and workable during a major
+emergency.
+
+### I. Emergency powers and habeas corpus
+
+The authors examine presidential emergency powers and the risk that
+crises can be used to restrict civil liberties. **Habeas corpus** allows
+a detained person to challenge the legality of detention. The tension is
+public safety versus constitutional rights.
+
+### J. Amending and grading the Constitution
+
+The book discusses how difficult it is to amend the Constitution, using
+the Equal Rights Amendment and Nineteenth Amendment as examples. It
+evaluates the Constitution against the Preamble's goals: forming a more
+perfect Union, establishing justice, ensuring domestic tranquility,
+providing for common defense, promoting general welfare, and securing
+liberty.
+
+### Why it matters
+
+This book provides institutional background for debates about
+representation and minority rule. Checks and balances can protect
+rights, but can also create gridlock or unequal influence.
+
+### Exam connections
+
+-   **Q5:** strongest source for bicameralism, Senate, vetoes,
+    supermajorities, Electoral College, and amendments.
+-   **Q6:** voting-rights expansion and constitutional change.
+-   **Q10:** pair with *Tyranny of the Minority*.
+-   **Q11:** Senate, Electoral College, gerrymandering, and filibuster.
 
-### The assigned sections identified in the earlier coursework notes
+Public reference: [publisher's discussion
+guide](https://cynthialevinson.com/wp-content/uploads/2017/07/FaultLinesConstitutionDG-FINAL.pdf).
+
+------------------------------------------------------------------------
 
-The previous notes identify these sections as the main assigned areas: Congress and Lobbying; Political Money; The Wealth Hoarders; and The Next Steps for You. Since the chapter pages themselves were not included in the upload, treat the following as a topic guide rather than a detailed summary of the exact wording or examples in the book.
+# Part II --- How the coursework fits together
 
-**A. Congress and Lobbying**
+The course materials revolve around one question:
 
-Understand the difference between a legislator, a constituent, and a lobbyist. A legislator makes laws; constituents are the people represented by that official; lobbyists try to influence government decisions for clients or organizations. Connect this to Lessig's point that fundraising and access can make politicians more attentive to wealthy donors and organized interests.
+**Does American democracy give people a meaningful and reasonably equal
+ability to influence government --- and what can citizens do when it
+does not?**
 
-**B. Political Money**
+  -----------------------------------------------------------------------
+  Theme                   Coursework              Connection
+  ----------------------- ----------------------- -----------------------
+  Citizenship             *A Citizen's Guide*;    Democracy needs
+                          McRaney                 informed citizens who
+                                                  participate rather than
+                                                  wait or give up.
 
-The chapter's topic connects to campaign donations, political spending, transparency, and the influence of wealthy funders. The central question is whether the public can tell who is paying to influence an election and whether candidates become dependent on a narrow group of donors.
+  Political money         Lessig; *Unrig*         Wealthy donors and
+                                                  organized interests can
+                                                  gain influence beyond
+                                                  their share of the
+                                                  population.
 
-**C. The Wealth Hoarders**
+  Constitutional          *Fault Lines*; *Tyranny Rules meant to slow
+  structure               of the Minority*        power can also create
+                                                  gridlock and unequal
+                                                  representation.
 
-This section connects economic concentration to political power. Keep the difference between **income** (money received over time) and **wealth** (assets accumulated minus debts) clear. A society can have large gaps in wealth even when people have jobs and receive income. The political question is whether concentrated wealth gives some people greater access to lawmakers, campaigns, and policy decisions.
+  Minority rights and     *Tyranny of the         Protecting minorities
+  minority rule           Minority*; *Fault       is essential, but
+                          Lines*                  institutions can also
+                                                  let a minority
+                                                  dominate.
 
-**D. The Next Steps for You**
+  Democratic progress     *Tyranny of the         Major reforms required
+                          Minority*; *Fault       sustained movements and
+                          Lines*                  constitutional changes.
+
+  Public policy           *Where to Invade Next*; Government choices
+                          PBS                     affect daily life;
+                                                  citizens can compare
+                                                  systems and push for
+                                                  change.
 
-This section is about moving from recognizing problems to taking part in solutions. The book's official reform materials include public financing of elections, limits and transparency for political money, easier voter registration and voting, nonpartisan redistricting, ranked-choice voting, proportional representation, and a national popular vote approach to presidential elections.
+  Media                   PBS documentary         Democracy needs people
+                                                  who can distinguish
+                                                  evidence from
+                                                  misinformation.
+
+  Activism                McRaney; PBS; reform    People may hesitate or
+                          chapters                feel powerless, but
+                                                  organized action can
+                                                  change institutions.
+  -----------------------------------------------------------------------
+
+## Three especially important connections
+
+### 1. Lessig + *Unrig* + *Tyranny of the Minority*
+
+Lessig explains how money can influence which candidates become viable.
+*Unrig* expands this to lobbying, political spending, wealth, and
+election rules. *Tyranny of the Minority* explains how constitutional
+and electoral structures can allow a minority to exercise power after
+votes are counted. Political inequality can occur **before voting** (who
+has money and access) and **after voting** (how votes translate into
+power).
+
+### 2. PBS + McRaney
 
-### Important terms and reform ideas
+The documentary says democracy needs citizens to participate. The
+bystander effect explains why people may wait for someone else; learned
+helplessness explains why people may believe action cannot matter.
+DoSomething, MADD, participatory budgeting, and public service show what
+action can look like.
+
+### 3. *Fault Lines* + *Tyranny of the Minority*
+
+Both examine constitutional design. *Fault Lines* explains how the
+framers' compromises created the Senate and Electoral College. *Tyranny
+of the Minority* argues that some institutions now give minorities too
+much power. A strong answer recognizes both sides: checks can protect
+rights, but excessive counter-majoritarian rules can undermine equal
+representation.
+
+------------------------------------------------------------------------
+
+# Part III --- Teacher's 11 sample questions mapped to coursework
 
-- **Transparent money:** Political spending where the public can identify who supplied the money.
-- **Dark money:** Political spending where the original source of the funds is difficult for the public to identify.
-- **Public campaign financing:** Public support for campaigns intended to reduce candidates' dependence on wealthy donors.
-- **Citizen muscle:** Political influence exercised through voting, organizing, contacting officials, attending public meetings, and other forms of civic participation.
-- **Consumer muscle:** Influence exercised through purchasing decisions, boycotts, and market choices. The course distinction is that consumer choices can matter, but they do not replace organized citizen participation in changing public rules.
+These are study maps, not memorized scripts. For each question, know the
+reading's argument and at least one concrete example.
 
-### Why it matters for POLS 202
+## 1. What does it mean to be a good citizen? Has your understanding changed?
 
-*Unrig* connects political money, unequal wealth, lobbying, voting access, and election rules. It gives you a reform-focused answer to the question of who has power and what ordinary citizens can do about it.
-
-**Best exam connections:** Questions **3, 4, 8, 10, and 11**. Pair it with Lessig: Lessig explains the donor-dependence problem, while *Unrig* lays out a wider set of reforms.
-
----
-
-## 8. Cynthia Levinson and Sanford Levinson: *Fault Lines in the Constitution*
-
-**Status: Online reconstruction — your file marks this book as unavailable.**
-
-### Main idea
-
-The book looks at how constitutional rules created through the arguments and compromises of the 1787 Constitutional Convention continue to shape modern political problems. The authors connect particular parts of the Constitution to issues such as representation, voting, the Electoral College, gerrymandering, presidential power, and constitutional change.
-
-The publisher's teacher discussion guide confirms that the book is organized around questions about the strengths and weaknesses of constitutional rules. The guide is not the full book, but it gives a reliable outline of the topics.
-
-### Main topic groups
-
-**A. How Congress is structured**
-
-The book examines bicameralism (two houses of Congress), equal state representation in the Senate, the presidential veto, and supermajority rules. These rules can prevent rushed decisions and divide power, but they can also make it difficult for a majority to pass legislation.
-
-**B. Who is represented**
-
-The discussion guide includes gerrymandering, Washington, D.C., voting rights, and the representation of U.S. territories. D.C. residents and residents of U.S. territories have limited representation in Congress compared with residents of states. This raises questions about taxation, political voice, and equal representation.
-
-**C. Who can vote and who can run for office**
-
-The guide discusses voting rights and the constitutional eligibility rules for Congress and the presidency. The Constitution sets minimum ages: 25 for the House, 30 for the Senate, and 35 for the presidency. It does not set a maximum age for these offices.
-
-**D. How presidents are chosen and limited**
-
-The guide examines presidential term limits and the Electoral College. The Twenty-second Amendment limits a president to two elected terms. The Electoral College can produce a different winner from the national popular vote, and the guide asks students to consider alternatives such as eliminating winner-take-all rules or adopting a national popular vote plan.
-
-**E. Executive power and civil liberties during emergencies**
-
-The guide includes emergency powers, habeas corpus, continuity in government, presidential succession, and inauguration timing. The underlying issue is how government can respond to a crisis without giving officials unlimited power or removing citizens' constitutional protections.
-
-**F. Can and should the Constitution change?**
-
-The book's discussion guide asks about the Equal Rights Amendment, the Nineteenth Amendment, and the difficulty of amending the Constitution. It also asks readers to evaluate the Constitution's Preamble and its goals, including promoting the general welfare.
-
-### Important terms from this material
-
-- **Bicameral legislature:** A legislature with two chambers; the U.S. Congress has the House and the Senate.
-- **Direct democracy:** Citizens vote directly on laws or policy proposals, such as through an initiative or referendum.
-- **Representative democracy:** Citizens elect officials to make laws and decisions on their behalf.
-- **Presidential veto:** The president's power to reject a bill passed by Congress, subject to the constitutional override process.
-- **Habeas corpus:** A legal protection that allows a person detained by the government to challenge the legality of that detention.
-- **Constitutional amendment:** A formal change to the Constitution, requiring a demanding proposal and ratification process.
-
-### Why it matters for POLS 202
-
-This book connects the Constitution's design to practical democratic consequences. Its central tension is that constitutional rules can protect rights and limit government power, but they can also make representation unequal or make reform difficult. You should be able to explain both sides rather than simply saying the Constitution is good or bad.
-
-**Best exam connections:** Questions **5, 6, 10, and 11**. It is the strongest match for the Constitution question and the teacher's terms about bicameralism, representation, age requirements, the Electoral College, direct democracy, and constitutional change.
-
-**Coverage caution:** The study sheet also lists presidential pardons, the unitary executive, impeachment, judicial nominations, and Supreme Court ethics. Those topics are not explained in detail in the uploaded excerpts or the public discussion-guide pages summarized here. Know their basic definitions, but do not assume this guide contains the full assigned examples for them.
-
----
-
-# Part II — How the readings fit together
-
-The readings are not separate islands. They approach the same big course question from different angles: **Does American democracy give people equal political influence, and what can citizens do when it does not?**
-
-| Big theme | Best coursework connection | What the connection shows |
-|---|---|---|
-| Good citizenship | PBS documentary + McRaney | Citizens need information, responsibility, and a willingness to act. People may disengage because they wait for others or believe action is pointless. |
-| Political money and wealth | Lessig + *Unrig* | A person may have one vote but unequal access to candidates and policymakers because campaign finance and lobbying reward wealth. |
-| Minority rule | *Tyranny of the Minority* + *Fault Lines* | Constitutional and electoral rules can protect rights, but they can also let a political minority block or govern over a majority. |
-| Democratic reform | *Unrig* + *Tyranny of the Minority* + PBS | Reform requires better rules and long-term public participation, not just complaints about government. |
-| Media and public opinion | PBS documentary | Citizens need to verify claims because misinformation can damage trust and make democratic discussion harder. |
-| Public policy and quality of life | *Where to Invade Next* + PBS | Government decisions affect daily life, and comparing other systems can reveal alternatives worth debating. |
-| Constitutional change | *Fault Lines* + *Tyranny of the Minority* | The Constitution creates stability, but some of its original compromises and institutional rules can require reform. |
-
-### Three especially useful connections to explain out loud
-
-**1. Lessig + *Tyranny of the Minority***
-
-Lessig argues that wealthy donors can influence which candidates become competitive. Levitsky and Ziblatt argue that electoral and constitutional rules can let a political minority exercise power even without majority support. Together, they show that political power can be unequal both before votes are cast (who gets money and access) and after votes are counted (how votes translate into power).
-
-**2. PBS + McRaney**
-
-The PBS documentary says democracy requires citizens to participate. The bystander effect explains why people may wait for someone else to act, while learned helplessness explains why people may give up because they think action cannot matter. Together, these readings explain two different barriers to civic participation.
-
-**3. *Fault Lines* + *Tyranny of the Minority***
-
-Both examine how constitutional rules affect representation. *Fault Lines* asks why the rules were created and whether they should be changed; *Tyranny of the Minority* argues that some rules now give minorities too much power. A strong answer should also recognize the counterargument: some limits on majorities are necessary to protect rights.
-
----
-
-# Part III — The smaller vocabulary set to memorize
-
-These 15 entries are my recommended core set because they connect directly to several readings and several sample exam questions. Each entry gives you a short definition and a course connection.
-
-1. **Civic obligations / citizen muscle:** Civic obligations are the responsibilities people have to maintain democracy; citizen muscle is the ability to influence government through voting, organizing, public meetings, and contacting officials. The PBS documentary and *Unrig* both argue that citizens must do more than watch politics or shop their way toward change.
-
-2. **Consumer muscle:** Consumer muscle is the influence people have through buying choices and boycotts. It can support a cause, but the course distinction is that consumer action cannot replace citizen action such as voting, organizing, or changing public policy.
-
-3. **Democratic norms:** Norms are unwritten expectations that help democracy function, such as accepting election results and allowing a peaceful transfer of power. The PBS documentary uses Washington's two-term tradition and January 6, 2021, to show why norms matter and why some norms must be challenged when they are unjust.
-
-4. **Media literacy / lateral reading:** Media literacy means checking who created a claim, what evidence supports it, and what independent sources say; lateral reading means leaving the original source to verify it elsewhere. The PBS transcript's Teen Fact-Checking Network teaches these habits as part of being an informed citizen.
-
-5. **Participatory budgeting:** Residents help decide how part of a public budget is spent. The Evanston example in the PBS documentary shows how local participation gives people a direct role in public decisions.
-
-6. **Money election / structural corruption:** The money election is the fundraising contest that candidates often need to succeed in before the public election; structural corruption is the unequal influence created by the system even without an illegal bribe. Lessig's Lesterland metaphor explains why dependence on a small donor group can conflict with representation of the public.
-
-7. **Lobbyist / revolving door:** A lobbyist tries to influence government for a client or organization; the revolving door is the movement of officials between government work and private lobbying jobs. Lessig argues that these relationships can make political access and future employment affect public decision-making.
-
-8. **Counter-majoritarian institutions vs. minority rule:** Counter-majoritarian institutions limit majority power, sometimes to protect rights; minority rule occurs when a political minority can govern or block the majority. *Tyranny of the Minority* argues that protecting civil liberties is necessary, but excessive minority veto points can make government unresponsive.
-
-9. **Electoral College / winner-take-all:** The Electoral College is the indirect system used to choose the president, and most states award all their electoral votes to the statewide winner. *Tyranny of the Minority* uses this rule to explain how a candidate can win the presidency without winning the national popular vote.
-
-10. **First-past-the-post / gerrymandering:** First-past-the-post means the candidate with the most votes in a district wins, even without more than half; gerrymandering means drawing district lines to advantage a party or group. *Tyranny of the Minority* connects these rules to unequal representation and distorted election outcomes.
-
-11. **Voting Rights Act / preclearance:** The Voting Rights Act of 1965 aimed to stop discriminatory voting practices, and preclearance required certain jurisdictions to get federal approval before changing election rules. The John Lewis and *Shelby County v. Holder* example in *Tyranny of the Minority* shows how voting protections can be weakened and why access to voting matters.
-
-12. **Filibuster / supermajority:** A filibuster can let a Senate minority block legislation, while a supermajority is a vote threshold higher than a simple majority. *Tyranny of the Minority* and *Fault Lines* connect these rules to the question of whether minority protections prevent abuse or prevent elected majorities from governing.
-
-13. **The three-fifths, two-thirds, and three-fourths rules:** The three-fifths clause was a founding-era formula that counted enslaved people as three-fifths of a person for representation and taxation; it was not a voting-rights rule. Two-thirds and three-fourths appear in constitutional procedures, including proposing and ratifying amendments. Do not mix the slavery-era representation formula up with modern supermajority voting rules.
-
-14. **Social movement / sustained activism:** A social movement is organized collective action that tries to change public opinion, political incentives, or law. *Tyranny of the Minority* uses the civil rights and women's suffrage movements to show that major reforms usually take years of organizing, coalition-building, and persistence.
-
-15. **Bystander effect vs. learned helplessness:** The bystander effect is when people in a crowd wait for someone else to act; learned helplessness is when people stop trying because they believe they have no control. McRaney's chapters explain two different psychological reasons people may avoid civic or community action.
-
----
-
-# Part IV — Match the teacher's 11 sample questions to coursework
-
-**1. What does it mean to be a good citizen? Has your understanding changed?**
-
-Use the PBS documentary for civic obligations, informed voting, civility, media literacy, public service, and participatory budgeting. Add McRaney to explain why people sometimes fail to act. Your personal reflection must come from your own experience, not a sentence invented for you.
-
-**2. Which readings or videos had the greatest impact on you?**
-
-Choose one or two materials you can explain with specific detail. Strong options from the supplied text are the PBS documentary, Lessig's Lesterland talk, and *Tyranny of the Minority*. You can also use *Where to Invade Next* if you can describe a particular country example and evaluate the film's argument.
-
-**3. How healthy is American democracy?**
-
-Use PBS for polarization, democratic norms, misinformation, and civic participation; Lessig for donor influence; and *Tyranny of the Minority* for minority-rule risks and institutional barriers. A balanced answer should identify strengths as well as weaknesses.
-
-**4. Who has power in American politics, and who does not?**
-
-Use Lessig to explain donor dependence and lobbying. Use *Unrig* for political money, wealth concentration, and reforms. Use *Tyranny of the Minority* for how the Senate, Electoral College, Supreme Court, and electoral rules shape political power.
-
-**5. How well has the Constitution served American democracy?**
-
-Use *Fault Lines* for the framers' compromises, bicameralism, the Senate, vetoes, the Electoral College, and amendment rules. Use *Tyranny of the Minority* for the three-fifths clause, minority rights, counter-majoritarian institutions, and the possibility of minority rule. Explain both the benefits of checks on power and the costs of unequal representation.
-
-**6. How has the United States become more democratic, and where has it failed?**
-
-Use the Reconstruction Amendments, the Voting Rights Act, John Lewis and Bloody Sunday, the women's suffrage movement, and the Seventeenth and Nineteenth Amendments. *Tyranny of the Minority* is especially useful for showing that reforms were achieved through long-term organizing and were sometimes later weakened.
-
-**7. How did the 2026 midterms illustrate course themes?**
-
-The midterms took place on **November 3, 2026**. Democrats won control of both the House and Senate. As of November 27, an Associated Press-based results tracker listed a 56–44 Democratic Senate and a 259–173 Democratic House, with three House races still uncalled. Connect this to electoral accountability and the importance of midterm elections, then explain how institutions such as the Senate, district maps, and electoral rules can still affect how votes translate into power. Do not claim that the results alone prove the system is perfectly representative.
-
-**8. How does meaningful political and social change happen?**
-
-Use participatory budgeting, DoSomething, and MADD from the PBS documentary. Use the civil rights and women's suffrage examples from *Tyranny of the Minority* to explain long-term organizing. McRaney helps explain why people may wait or give up instead of participating.
-
-**9. How has the course changed the way you think about political information and media?**
-
-Use the PBS documentary's three fact-checking questions and lateral reading. Explain how misinformation can damage trust and make people less able to understand or discuss issues. The study sheet also lists *The Social Dilemma*, *Amusing Ourselves to Death*, filter bubbles, and echo chambers, but those full readings are not in the uploaded coursework text.
-
-**10. Connect two or three important ideas from different parts of the course.**
-
-Good combinations include: Lessig's money election + minority rule; PBS media literacy + informed citizenship; McRaney's inaction mechanisms + civic participation; or *Fault Lines* + *Tyranny of the Minority* on constitutional rules and representation. Explain the actual relationship between the concepts rather than simply naming them.
-
-**11. To what extent can a minority exercise power over the majority?**
-
-Use *Tyranny of the Minority* as your main reading. Explain the difference between minority rights and minority rule, then discuss the Senate, Electoral College, filibuster, gerrymandering, and Supreme Court. Use *Fault Lines* to discuss why some of these structures were created and whether they should be reformed.
-
----
-
-# Part V — What this guide does not fully cover
-
-The teacher's list contains more terms than can be responsibly explained from the supplied text. The following topics appear on the study sheet but are not explained in detail in the coursework excerpts included in this upload:
-
-- **Foundational citizenship topics:** citizenship exam, three linked components of citizenship, paradox and dilemma of citizenship, libertarian citizenship, democracy of one, Planet Dave, and Miles's Law.
-- **Other media and activism materials:** *The Social Dilemma*, *Amusing Ourselves to Death*, filter-bubble and echo-chamber readings, Loeb's activism readings, the Rosa Parks discussion, Brockman's principles of hope, and Zinn's “The Optimism of Uncertainty.”
-- **Court and executive topics:** Merrick Garland, Amy Coney Barrett, Clarence Thomas, nomination and confirmation processes, Supreme Court ethics, presidential pardons, the unitary executive, and impeachment.
-- **Other policy and constitutional vocabulary:** detailed tax-policy readings, the Equal Rights Amendment's full history, the 27th Amendment, U.S. territories, Washington, D.C., and some of the voting amendments.
-- **Your own submitted work:** your journals, discussion posts, Action Assignment, and current-events posts are not in the three uploads. Your teacher explicitly says the oral exam may ask you to explain arguments you made in those assignments.
-
-This does not mean those topics are unimportant. It means the uploaded materials do not provide enough detail to present a course-specific explanation for all of them. Use any notes or Canvas pages you have for those areas, especially your own written work.
-
----
-
-# Online sources used for the unavailable materials
-
-These links support the **online reconstruction** sections. They are included so you can check where those summaries came from.
-
-### *Where to Invade Next*
-
-- [British Film Institute — film synopsis](https://player.bfi.org.uk/rentals/film/watch-where-to-invade-next-2015-online)
-- [Rotten Tomatoes — film synopsis and country examples](https://www.rottentomatoes.com/m/where_to_invade_next)
-- [TIME — review and discussion of the film's selective examples](https://time.com/4160604/where-to-invade-next-michael-moore-review/)
-
-### *Unrig: How to Fix Our Broken Democracy*
-
-- [Official book website — overview and authors](https://www.unrigbook.com/about)
-- [Official book website — table of contents / sample chapter](https://www.unrigbook.com/start-reading)
-- [Official book website — proposed solutions](https://www.unrigbook.com/solutions)
-- [Annie Leonard on citizen muscle and consumer muscle](https://www.actipedia.org/project/call-makes-change-approachable)
-
-### *Fault Lines in the Constitution*
-
-- [Peachtree Publishers' teacher discussion guide (PDF)](https://cynthialevinson.com/wp-content/uploads/2017/07/FaultLinesConstitutionDG-FINAL.pdf)
-- [Open Library — book description and contents](https://openlibrary.org/works/OL19715956W/Fault_lines_in_the_Constitution)
-
-### 2026 midterm results
-
-- [Associated Press — how control of Congress was called in the 2026 midterms](https://www.ap.org/the-definitive-source/behind-the-news/calling-control-of-congress-in-the-2026-midterm-elections/)
-- [AP-based 2026 midterm results tracker, updated November 27, 2026](https://inksight.us/2026-midterm-election-results/)
-- [Ballotpedia — 2026 U.S. Congress results](https://ballotpedia.org/Election_results%2C_2026%3A_U.S._Congress)
-
----
-
-## Final reminder
-
-For the oral exam, do not try to recite this whole document. Pick a small number of examples you genuinely understand, be able to define the important terms, and practice connecting one reading to another. Your strongest answers will sound like **you explaining an argument and supporting it with evidence from class**, not like a memorized encyclopedia entry.
+**Best material:** *A Citizen's Guide*. Discuss civic obligations beyond
+voting: being informed, practicing civility, understanding norms,
+supporting the common good, serving communities, and rejecting political
+violence. Use the Teen Fact-Checking Network, participatory budgeting,
+MADD, or DoSomething. McRaney explains why people sometimes wait for
+others or feel participation is pointless.
+
+## 2. Which readings or videos had the greatest impact?
+
+Possible materials: PBS (active citizenship), Lessig (money and
+representation), *Tyranny of the Minority* (institutional minority
+rule), or *Where to Invade Next* (comparing policy choices). Explain the
+argument, one specific example, and why it matters.
+
+## 3. How healthy is American democracy?
+
+Use PBS for polarization, misinformation, weak civic education, and
+norms; Lessig for donor influence; *Tyranny of the Minority* for
+minority rule, gerrymandering, and voting-rights setbacks. Also
+recognize strengths: constitutional rights, elections, civic
+organizations, and the possibility of reform.
+
+## 4. Who has power in American politics, and who doesn't?
+
+Use Lessig's money-election metaphor, *Unrig* on lobbying and wealth,
+and *Tyranny of the Minority* on the Senate, Electoral College, Supreme
+Court, and district maps. Distinguish having a formal vote from having
+equal practical influence.
+
+## 5. How well has the Constitution served American democracy?
+
+Use *Fault Lines* for the framers' compromises, bicameralism, Senate,
+veto, supermajorities, federalism, Electoral College, and amendment
+process. Use *Tyranny of the Minority* for the three-fifths clause,
+minority rights, voting protections, and minority rule. Explain benefits
+(checks and rights protection) and weaknesses (gridlock and unequal
+representation).
+
+## 6. How has the U.S. become more democratic, and where has it failed?
+
+Use the Reconstruction Amendments (13th, 14th, 15th), women's suffrage
+and the Nineteenth Amendment, the Seventeenth Amendment (direct election
+of senators), Civil Rights Act of 1964, Voting Rights Act of 1965, John
+Lewis, Bloody Sunday, and the later weakening of preclearance. The
+lesson is that democratic expansion required long-term organizing and
+could be weakened.
+
+## 7. How did the 2026 midterms illustrate course themes?
+
+Use the course's institutional framework: participation and turnout
+(PBS), campaign money and donor influence (Lessig and *Unrig*), and how
+district maps, Senate structure, and electoral rules shape the
+translation of votes into seats (*Tyranny of the Minority* and *Fault
+Lines*). **The supplied coursework excerpts do not provide detailed 2026
+results.** Use verified results and the specific class discussion; do
+not invent what the results prove.
+
+## 8. How does meaningful political and social change happen?
+
+Use MADD, DoSomething, participatory budgeting, public service, and
+nonviolent action from PBS. Use civil rights and women's suffrage from
+*Tyranny of the Minority*. Reform requires organization, public
+pressure, coalition-building, persistence, and eventually changes in law
+or political incentives. McRaney explains why people may fail to act or
+give up.
+
+## 9. How has the course influenced how you think about political information and media?
+
+Use the documentary's three fact-checking questions and lateral reading.
+Explain how reliable information supports informed voting and productive
+disagreement.
+
+## 10. What are two or three important ideas from different parts of the course that connect?
+
+Good combinations: - Lessig's money election + *Tyranny of the
+Minority*: unequal influence before and after voting. - PBS civic
+obligations + McRaney: democracy needs action, but people may wait or
+feel powerless. - *Fault Lines* + *Tyranny of the Minority*:
+constitutional checks can protect rights but also produce minority
+rule. - *Where to Invade Next* + PBS: public policy shapes the common
+good, and citizens can learn from other systems.
+
+## 11. To what extent does the political system allow a minority to exercise power over the majority?
+
+Use *Tyranny of the Minority*. Explain counter-majoritarian institutions
+and distinguish minority rights from minority rule. Discuss the Senate,
+Electoral College, Supreme Court, filibuster, and gerrymandering. Use
+*Fault Lines* to explain why some structures were created and what
+reforms are debated.
+
+------------------------------------------------------------------------
+
+# Part IV --- 15 high-value terms to memorize
+
+Each entry is intentionally short: definition plus connection to
+coursework.
+
+1.  **Civic obligations:** Responsibilities citizens have to keep
+    democracy functioning, including staying informed, participating,
+    and supporting the common good. *A Citizen's Guide* argues voting
+    alone is not enough.
+2.  **Democratic norms:** Unwritten expectations such as accepting
+    election results and transferring power peacefully. PBS shows why
+    norms matter and why unjust norms, such as excluding groups from
+    voting, should be challenged.
+3.  **Media literacy / lateral reading:** Media literacy is evaluating
+    the source and evidence behind information; lateral reading means
+    checking independent sources outside the original page. The Teen
+    Fact-Checking Network in PBS teaches this as a democratic skill.
+4.  **Money election / structural corruption:** The money election is
+    the fundraising contest candidates must often succeed in before the
+    public election; structural corruption is a system that distorts
+    representation without necessarily involving illegal conduct.
+    Lessig's "Lesterland" metaphor explains how a small donor group can
+    gain disproportionate influence.
+5.  **Lobbyist / revolving door:** A lobbyist tries to influence
+    government for a client; the revolving door is movement between
+    government and private lobbying jobs. Lessig and *Unrig* connect
+    these relationships to unequal political access.
+6.  **Counter-majoritarian institutions / minority rule:**
+    Counter-majoritarian institutions limit majority power, sometimes to
+    protect rights; minority rule occurs when a political minority
+    governs over the majority. *Tyranny of the Minority* argues that
+    protections can become excessive.
+7.  **Gerrymandering / malapportionment:** Gerrymandering manipulates
+    district boundaries for political advantage; malapportionment gives
+    unequal representation to differently sized populations. *Tyranny of
+    the Minority* and *Fault Lines* show how both distort
+    representation.
+8.  **Voting Rights Act / preclearance:** The VRA of 1965 aimed to
+    prevent racial discrimination in voting; preclearance required
+    certain jurisdictions to get federal approval before changing voting
+    rules. The John Lewis and *Shelby County* examples show why voting
+    protections matter.
+9.  **Electoral College / winner-take-all:** The Electoral College
+    indirectly chooses the president; winner-take-all rules award all of
+    a state's electoral votes to its statewide winner in most states.
+    *Fault Lines* and *Tyranny of the Minority* connect these rules to
+    unequal campaign attention and popular-vote/electoral-vote splits.
+10. **Bicameralism / supermajority:** Bicameralism means a legislature
+    has two chambers; a supermajority is a threshold higher than a
+    simple majority. *Fault Lines* explains how Congress's two chambers,
+    vetoes, and filibuster rules can slow legislation.
+11. **Social movement / sustained activism:** A social movement is
+    organized collective action seeking political or social change.
+    *Tyranny of the Minority* uses women's suffrage and civil rights to
+    show reform takes years of organizing and pressure.
+12. **Bystander effect / learned helplessness:** The bystander effect is
+    when people wait for someone else to act; learned helplessness is
+    when people stop trying because they believe they cannot change the
+    situation. McRaney's chapters explain two different barriers to
+    civic participation.
+13. **Common good / participatory budgeting:** The common good refers to
+    services and conditions benefiting a community; participatory
+    budgeting lets residents help decide how public money is spent. PBS
+    uses libraries, public services, and Evanston's budgeting process as
+    examples.
+14. **Informed patriotism:** Supporting the country while understanding
+    its principles and pursuing political goals lawfully. PBS contrasts
+    this with using patriotism to justify political violence or
+    rejecting democratic outcomes.
+15. **Direct democracy / representative democracy:** Direct democracy
+    lets citizens vote directly on policy; representative democracy uses
+    elected officials to decide. *Fault Lines* discusses initiatives and
+    referenda as ways citizens can participate beyond elections.
+
+------------------------------------------------------------------------
+
+# Part V --- What to prioritize
+
+1.  **PBS documentary:** know its examples and its picture of good
+    citizenship.
+2.  **Lessig's "Lesterland":** explain the money-election metaphor and
+    structural corruption.
+3.  **Tyranny of the Minority:** understand minority rights versus
+    minority rule, counter-majoritarian institutions, voting rights, and
+    democratic reform.
+4.  **Fault Lines:** learn how the Constitution structures government
+    and why the authors question the Senate, Electoral College, veto,
+    filibuster, and amendment process.
+5.  **Unrig:** understand how money, lobbying, wealth, voting rules, and
+    district maps affect political influence.
+6.  **McRaney chapters:** know the difference between the bystander
+    effect and learned helplessness.
+7.  **Where to Invade Next:** know the comparative-policy argument and a
+    few country examples; remember Moore selects examples to persuade,
+    so evaluate the film critically.
+
+## How to answer an oral question
+
+For any concept or reading, practice four steps: 1. **Definition or
+argument:** What does the term mean, or what is the author claiming? 2.
+**Course example:** What specific event, example, or case did the
+reading use? 3. **Real-world significance:** Why does this matter for
+democracy, representation, rights, or public policy? 4. **Connection:**
+Which other reading or exam question does it connect to?
+
+You do not need to memorize every paragraph. You do need to explain the
+main argument and give a concrete example from the assigned material.
+
+------------------------------------------------------------------------
+
+## Coverage and sources
+
+### Text supplied in the coursework
+
+-   PBS transcript: *A Citizen's Guide to Preserving Democracy*.
+-   Lawrence Lessig: "Lesterland" / "We the People and the Republic We
+    Must Reclaim."
+-   Selected excerpts from Steven Levitsky and Daniel Ziblatt, *Tyranny
+    of the Minority*.
+-   David McRaney, *You Are Not So Smart*, Chapter 10, "The Bystander
+    Effect."
+-   David McRaney, *You Are Not So Smart*, Chapter 37, "Learned
+    Helplessness."
+
+### Reconstructed because the original was unavailable
+
+-   Michael Moore, *Where to Invade Next* (2015).
+-   Daniel G. Newman and George O'Connor, *Unrig: How to Fix Our Broken
+    Democracy*.
+-   Cynthia and Sanford Levinson, *Fault Lines in the Constitution*.
+
+### Public references used for reconstruction
+
+-   [Where to Invade Next --- BFI
+    review](https://www.bfi.org.uk/sight-and-sound/reviews/where-invade-next-first-look)
+-   [Where to Invade Next --- RogerEbert.com
+    review](https://www.rogerebert.com/reviews/where-to-invade-next-2015)
+-   [Where to Invade Next --- film
+    synopsis](https://www.rottentomatoes.com/m/where_to_invade_next)
+-   [Unrig --- official book overview and
+    contents](https://www.unrigbook.com/about)
+-   [Unrig --- official sample chapter and
+    contents](https://www.unrigbook.com/start-reading)
+-   [Fault Lines in the Constitution --- publisher's discussion
+    guide](https://cynthialevinson.com/wp-content/uploads/2017/07/FaultLinesConstitutionDG-FINAL.pdf)
+
+**Limitation:** Where the full assigned chapter or video transcript was
+not supplied, this guide summarizes the publicly documented argument and
+the chapter/topic titles visible in the coursework list. It does not
+pretend to contain details that were not available.
